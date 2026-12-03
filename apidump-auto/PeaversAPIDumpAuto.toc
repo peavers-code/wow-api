@@ -1,4 +1,4 @@
-## Interface: 120001, 120005, 120007
+## Interface: 120001, 120005, 120007, 120100, 120105, 120107
 ## Title: Peavers API Dump — Auto (dev)
 ## Notes: Dev-only. Auto-dumps on login then quits (dump server). Enable with PeaversAPIDump.
 ## Author: Peavers
