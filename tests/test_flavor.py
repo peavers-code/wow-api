@@ -23,6 +23,7 @@ class FlavorTest(unittest.TestCase):
         self.assertEqual(flavor.flavor_from_project_id(2), "era")
         self.assertEqual(flavor.flavor_from_project_id(11), "wrath")
         self.assertEqual(flavor.flavor_from_project_id(14), "cata")
+        self.assertEqual(flavor.flavor_from_project_id(18), "forever")
         self.assertEqual(flavor.flavor_from_project_id("1"), "mainline")  # stringified
         self.assertIsNone(flavor.flavor_from_project_id(999))
         self.assertIsNone(flavor.flavor_from_project_id(None))
@@ -30,6 +31,7 @@ class FlavorTest(unittest.TestCase):
     def test_from_interface_ranges(self):
         self.assertEqual(flavor.flavor_from_interface(120007), "mainline")
         self.assertEqual(flavor.flavor_from_interface(11507), "era")
+        self.assertEqual(flavor.flavor_from_interface(16001), "forever")
         self.assertEqual(flavor.flavor_from_interface(50500), "mists")
         self.assertEqual(flavor.flavor_from_interface(40400), "cata")
         self.assertEqual(flavor.flavor_from_interface(30403), "wrath")
@@ -44,6 +46,7 @@ class FlavorTest(unittest.TestCase):
         self.assertEqual(flavor.flavor_from_toc_filename("Foo_Mists.toc"), "mists")
         self.assertEqual(flavor.flavor_from_toc_filename("Foo_Cata.toc"), "cata")
         self.assertEqual(flavor.flavor_from_toc_filename("Foo_Wrath.toc"), "wrath")
+        self.assertEqual(flavor.flavor_from_toc_filename("Foo_Camelot.toc"), "forever")
         # case-insensitive
         self.assertEqual(flavor.flavor_from_toc_filename("Foo_VANILLA.toc"), "era")
         # unknown suffix -> None (so resolve_toc_flavor can fall through)

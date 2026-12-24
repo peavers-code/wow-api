@@ -1,4 +1,4 @@
-## Interface: 11507
+## Interface: 11509
 ## Title: Peavers API Dump (dev)
 ## Notes: Dev-only. /papidump captures the client Lua API to SavedVariables for static analysis.
 ## Author: Peavers

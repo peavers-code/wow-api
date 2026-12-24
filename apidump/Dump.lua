@@ -14,7 +14,7 @@
 
   Multi-flavor: each WoW edition (retail, Classic Era, MoP Classic, ...) ships its own
   API surface, so run the above once PER CLIENT. The sibling TOCs (PeaversAPIDump_Vanilla,
-  _Mists, _Cata, _Wrath) let this addon load on each client; the dump records WOW_PROJECT_ID
+  _Mists, _Cata, _Wrath, _TBC, _Camelot) let this addon load on each client; the dump records WOW_PROJECT_ID
   so the generators sort the output under build/<FLAVOR>/<BUILD>/ automatically.
 
   Two products land in SavedVariables (PeaversAPIDumpDB):

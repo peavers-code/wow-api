@@ -3,7 +3,7 @@
 Each `build/<FLAVOR>/<INTERFACE>/` holds the defs generated from an in-game `/papidump` for
 that WoW edition + client build. **Committed** so addons and CI validate without a live client.
 
-`<FLAVOR>` is one of `mainline` (retail), `era` (Classic Era / Vanilla), `mists` (MoP
+`<FLAVOR>` is one of `mainline` (retail), `forever` (WoW Forever), `era` (Classic Era / Vanilla), `mists` (MoP
 Classic), `cata`, `wrath`, `tbc` — see `../config/flavors.json`. The flavor is derived from
 the dump's in-game `WOW_PROJECT_ID`, so each client sorts itself into the right directory.
 
