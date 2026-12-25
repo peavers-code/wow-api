@@ -19,4 +19,4 @@ jobs:
       repository: peavers-code/AddonSentry-cdk
       event-type: app-changed
       payload: '{"sha": "${{ github.sha }}"}'
-      runner: ubuntu-latest
+      runner: blacksmith-2vcpu-ubuntu-2404
