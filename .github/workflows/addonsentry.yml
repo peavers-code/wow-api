@@ -5,7 +5,7 @@ name: AddonSentry
 on:
   push:
     branches: [master]
-    paths: ["build/**", "ci/**", "config/**", "scripts/**", "vendor/**"]
+    paths: ["build/**", "ci/**", "config/**", "scripts/**", "vendor/**", "peavers-commons.lua"]
   workflow_dispatch:
 
 permissions:
