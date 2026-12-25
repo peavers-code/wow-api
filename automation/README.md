@@ -78,6 +78,5 @@ powershell -ExecutionPolicy Bypass -File C:\path\to\wow-api\automation\run-daily
 ## Note: AddonSentry does not see new defs immediately
 
 The AddonSentry worker bakes `build/` into its image (`COPY wow-api /opt/wow-api`). Pushing fresh defs
-to git updates the source of truth, but a running worker only picks them up on its next image rebuild
-/ deploy (or once the S3-refresh mechanism the Dockerfile describes is implemented). See the plan's
-"Part D" follow-up.
+to `master` starts a redeploy (`.github/workflows/addonsentry.yml`), and the worker picks them up when
+it finishes, a few minutes later. A flavor pinned to an older build stays on it until the pin moves.

@@ -15,8 +15,8 @@ It:
     4. for a new newest mainline build, points config/luarc.base.json at it
     5. commits, pushes, and opens the PR with gh (prints a compare link when gh is missing)
 
-The branch is chore/<flavor>-<build>-defs. Once the PR merges, AddonSentry still has to be
-redeployed, re-pinned and rescanned onto the build; the weekly addon health check does that.
+The branch is chore/<flavor>-<build>-defs. Merging the PR redeploys AddonSentry, which
+still has to be re-pinned and rescanned onto the build; the weekly addon health check does that.
 """
 import argparse
 import datetime
