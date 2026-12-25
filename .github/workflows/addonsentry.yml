@@ -1,0 +1,22 @@
+# AddonSentry carries a copy of these files, and its site lists the game versions found in it.
+# Redeploy it when they change, so both follow a new game build.
+name: AddonSentry
+
+on:
+  push:
+    branches: [master]
+    paths: ["build/**", "ci/**", "config/**", "scripts/**", "vendor/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  redeploy:
+    uses: peavers/.github/.github/workflows/dispatch.yml@v1
+    with:
+      repository: peavers-code/AddonSentry-cdk
+      event-type: app-changed
+      payload: '{"sha": "${{ github.sha }}"}'
+      runner: ubuntu-latest

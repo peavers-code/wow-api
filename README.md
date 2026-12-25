@@ -97,8 +97,9 @@ This is the "update the dump when the game changes" workflow:
    points `config/luarc.base.json` at a new newest mainline build, then commits, pushes and opens
    the PR with `gh`. `--dry-run` generates and shows the diff without touching git. Old builds
    stay for addons still on a prior Interface version.
-3. After the PR merges, AddonSentry needs a redeploy, a pin move and a rescan before it scans
-   against the new build. The weekly addon health check does that.
+3. Merging the PR redeploys AddonSentry, and its site then lists the new version. If a build is
+   pinned there, it still needs a pin move and a rescan before it scans against the new one. The
+   weekly addon health check does that.
 4. Now and then, refresh the vendored Ketho annotations to match the patch (re-clone, copy
    `Annotations/Core`, update `vendor/ketho/VENDOR.md`).
 
